@@ -114,8 +114,7 @@ const updateScoreBoard = () => {
 
   // Change the image source
   if (image && lastMatch != "") {
-    console.log(`img/${lastMatch}0.webp`);
-      image.src = `img/${lastMatch}0.webp`; // Replace with your new image URL
+      image.src = `img/${lastMatch}_paired.webp`;
       console.log(image.src);
   }
 };
