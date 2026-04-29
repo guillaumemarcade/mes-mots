@@ -1,38 +1,32 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
 
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  
+
   <title>Mes Mots</title>
 
   <link rel="stylesheet" href="css/style.prefix.css">
   <link rel="icon" type="image/png" href="img/mushroom.png">
-  <audio id="pig" src="mp3/pig.mp3"></audio>
-  <audio id="sheep" src="mp3/sheep.mp3"></audio>
-  <audio id="chicken" src="mp3/chicken.mp3"></audio>
-  <audio id="cow" src="mp3/cow.mp3"></audio>
-  <audio id="horse" src="mp3/horse.mp3"></audio>
-  <audio id="beaver" src="mp3/beaver.mp3"></audio>
-  <audio id="rabbit" src="mp3/rabbit.mp3"></audio>
-  <audio id="fox" src="mp3/fox.mp3"></audio>
-  <audio id="racoon" src="mp3/racoon.mp3"></audio>
-  <audio id="wolf" src="mp3/wolf.mp3"></audio>
-  <audio id="bear" src="mp3/bear.mp3"></audio>
-  <audio id="squirrel" src="mp3/squirrel.mp3"></audio>
-
 </head>
 
 <body>
 
-  <div id="game"></div>
-  <section class="grid">
+  <div id="set-picker">
+    <h1>Mes Mots</h1>
+    <div id="set-buttons"></div>
+  </div>
+
+  <div id="game" style="display:none"></div>
+
+  <section id="bottom-section" class="grid" style="display:none">
     <div id="gamification" class="card"><img src=""></div>
     <div id="scoreboard" class="card"></div>
   </section>
 
+  <script src="js/wordsets.js"></script>
   <script src="js/script.original.js"></script>
 </body>
 
